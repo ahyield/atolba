@@ -1,10 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
   <style>
-    path { fill: #0a0a0a; }
+    path { fill: #0e0e0e; stroke: #0e0e0e; }
     @media (prefers-color-scheme: dark) {
-      path { fill: #ffffff; }
+      path { fill: #ffffff; stroke: #ffffff; }
     }
   </style>
-  <path d="M50 5 L97 95 L74 95 L50 45 L26 95 L3 95 Z" />
-  <path d="M30 62 H70 V75 H30 Z" />
+  <!-- Bodoni Moda "A", outlined so it needs no web font; the stroke
+       thickens the hairlines enough to survive at 16px -->
+  <path stroke-width="60" stroke-linejoin="miter"
+    transform="translate(8.72 90) scale(0.05232 -0.05232)"
+    d="M418 467V506H1046V467ZM855 1529 1371 39H1526V0H881V39H1068L690 1209L281 39H493V0H52V39H235L761 1529Z" />
 </svg>
